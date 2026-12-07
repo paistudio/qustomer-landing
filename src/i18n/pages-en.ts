@@ -299,7 +299,7 @@ export const pagesEn: PagesBundle = {
       eyebrow: 'Legal',
       h1: 'Privacy policy',
       lead: 'This policy explains what personal data Qustomer handles, why, and the choices you have.',
-      updated: '2026-11-23',
+      updated: '2026-12-07',
       sections: [
         {
           h2: '1. Who we are',
@@ -351,31 +351,39 @@ export const pagesEn: PagesBundle = {
           ],
         },
         {
-          h2: '9. Transfers outside Indonesia',
+          h2: '9. TikTok and other connected accounts',
+          paras: [
+            'A business client can connect its TikTok account to the Qustomer app (app.qustomer.id). We receive only the data the account holder authorises on TikTok’s permission screen, such as basic profile information and, only where that permission is granted, content, comments or messages.',
+            'We use TikTok data only to provide the features the client asked for, such as showing the connected account and handling enquiries. We do not sell it, use it for advertising or share it with others, apart from the service providers that host and run the service.',
+            'You can disconnect at any time in the Qustomer app or by removing Qustomer’s access in your TikTok settings. To have TikTok data deleted, email team@qustomer.id. We delete it unless the law requires us to keep it.',
+          ],
+        },
+        {
+          h2: '10. Transfers outside Indonesia',
           paras: [
             'Some providers, such as WhatsApp (Meta) and cloud hosting, may process data outside Indonesia. We use providers that apply appropriate safeguards and, where required, we make sure protection is at least equivalent to Indonesian law.',
           ],
         },
         {
-          h2: '10. How long we keep it',
+          h2: '11. How long we keep it',
           paras: [
             'We keep data only as long as needed to provide the service, as the client instructs, and as the law requires. After that it is deleted or anonymised. Data held under a client contract is kept for up to 24 months after the contract ends.',
           ],
         },
         {
-          h2: '11. Security and data breaches',
+          h2: '12. Security and data breaches',
           paras: [
             'We use reasonable technical and organisational measures to protect personal data. If a breach affects personal data we handle, we will notify the affected client without delay so that required notices can be given within 3×24 hours, and we will notify individuals and the authority ourselves where we are responsible for doing so.',
           ],
         },
         {
-          h2: '12. Your rights',
+          h2: '13. Your rights',
           paras: [
             'Under Indonesian law, including the Personal Data Protection Law (UU PDP), you may ask to access, correct or delete your personal data, withdraw consent, and object to automated processing. If your data was collected by one of our clients, please contact that business, or contact us and we will pass your request on.',
           ],
         },
         {
-          h2: '13. Changes and contact',
+          h2: '14. Changes and contact',
           paras: [
             'We may update this policy and will change the date above when we do. Questions: team@qustomer.id.',
           ],
@@ -393,7 +401,7 @@ export const pagesEn: PagesBundle = {
       eyebrow: 'Legal',
       h1: 'Terms of service',
       lead: 'These terms cover your use of this website and explain how our service agreements work.',
-      updated: '2026-11-23',
+      updated: '2026-12-07',
       sections: [
         {
           h2: '1. About these terms and language',
@@ -426,31 +434,38 @@ export const pagesEn: PagesBundle = {
           ],
         },
         {
-          h2: '6. Intellectual property',
+          h2: '6. Connected accounts, including TikTok',
+          paras: [
+            'These terms also apply to the Qustomer app at app.qustomer.id. If you connect a TikTok account or another third-party account, you confirm you are allowed to do so and you authorise us to access it within the permissions you grant, only to provide the service.',
+            'Your use of TikTok remains subject to TikTok’s own terms and policies. You can disconnect at any time. Qustomer is not affiliated with or endorsed by TikTok.',
+          ],
+        },
+        {
+          h2: '7. Intellectual property',
           paras: [
             'The Qustomer name, logo and website content belong to Qustomer. You may not copy them without our permission.',
           ],
         },
         {
-          h2: '7. Liability',
+          h2: '8. Liability',
           paras: [
             'The website is provided as is. To the extent permitted by law, we are not liable for losses arising from use of this website.',
           ],
         },
         {
-          h2: '8. Changes to these terms',
+          h2: '9. Changes to these terms',
           paras: [
             'We may update these terms. The date above shows the latest version.',
           ],
         },
         {
-          h2: '9. Governing law and disputes',
+          h2: '10. Governing law and disputes',
           paras: [
             'These terms are governed by the laws of Indonesia. We first try to resolve disputes in good faith. If that fails, they go to the District Court of Sidoarjo (Pengadilan Negeri Sidoarjo).',
           ],
         },
         {
-          h2: '10. Contact',
+          h2: '11. Contact',
           paras: [
             'Qustomer, operated by PT Pilar Antar Informasi, Jaya Harmoni JH4-3, Sidoarjo, Indonesia. Questions: team@qustomer.id.',
           ],

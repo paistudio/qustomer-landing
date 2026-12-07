@@ -273,7 +273,7 @@ export const pagesId: PagesBundle = {
       eyebrow: 'Legal',
       h1: 'Kebijakan privasi',
       lead: 'Kebijakan ini menjelaskan data pribadi apa yang ditangani Qustomer, untuk apa, dan pilihan yang Anda miliki.',
-      updated: '2026-11-23',
+      updated: '2026-12-07',
       sections: [
         {
           h2: '1. Siapa kami',
@@ -325,31 +325,39 @@ export const pagesId: PagesBundle = {
           ],
         },
         {
-          h2: '9. Transfer ke luar Indonesia',
+          h2: '9. TikTok dan akun terhubung lainnya',
+          paras: [
+            'Klien bisnis dapat menghubungkan akun TikTok miliknya ke aplikasi Qustomer (app.qustomer.id). Kami hanya menerima data yang diizinkan pemilik akun pada layar izin TikTok, seperti informasi profil dasar dan, hanya jika izin tersebut diberikan, konten, komentar, atau pesan.',
+            'Data TikTok kami gunakan hanya untuk menjalankan fitur yang diminta klien, seperti menampilkan akun yang terhubung dan menangani pertanyaan pelanggan. Kami tidak menjualnya, tidak memakainya untuk iklan, dan tidak membagikannya, kecuali kepada penyedia layanan yang menghosting dan menjalankan layanan ini.',
+            'Anda dapat memutuskan hubungan kapan saja di aplikasi Qustomer atau dengan mencabut akses Qustomer di pengaturan TikTok. Untuk meminta penghapusan data TikTok, kirim email ke team@qustomer.id. Kami menghapusnya kecuali hukum mewajibkan kami menyimpannya.',
+          ],
+        },
+        {
+          h2: '10. Transfer ke luar Indonesia',
           paras: [
             'Sebagian penyedia, seperti WhatsApp (Meta) dan hosting cloud, mungkin memproses data di luar Indonesia. Kami memakai penyedia yang menerapkan pengamanan yang layak dan, jika disyaratkan, memastikan pelindungan setidaknya setara dengan hukum Indonesia.',
           ],
         },
         {
-          h2: '10. Berapa lama kami menyimpannya',
+          h2: '11. Berapa lama kami menyimpannya',
           paras: [
             'Kami menyimpan data hanya selama diperlukan untuk menjalankan layanan, sesuai instruksi klien, dan sebagaimana disyaratkan hukum. Setelah itu data dihapus atau dianonimkan. Data yang disimpan berdasarkan kontrak klien disimpan paling lama 24 bulan setelah kontrak berakhir.',
           ],
         },
         {
-          h2: '11. Keamanan dan kebocoran data',
+          h2: '12. Keamanan dan kebocoran data',
           paras: [
             'Kami menerapkan langkah teknis dan organisasi yang wajar untuk melindungi data pribadi. Jika terjadi kebocoran yang memengaruhi data pribadi yang kami tangani, kami akan segera memberi tahu klien terkait agar pemberitahuan yang disyaratkan dapat diberikan dalam 3×24 jam, dan kami sendiri akan memberi tahu individu serta otoritas jika itu menjadi tanggung jawab kami.',
           ],
         },
         {
-          h2: '12. Hak Anda',
+          h2: '13. Hak Anda',
           paras: [
             'Berdasarkan hukum Indonesia, termasuk Undang-Undang Pelindungan Data Pribadi (UU PDP), Anda dapat meminta akses, perbaikan, atau penghapusan data pribadi Anda, menarik persetujuan, dan menolak pemrosesan otomatis. Jika data Anda dikumpulkan oleh salah satu klien kami, silakan hubungi bisnis tersebut, atau hubungi kami dan kami akan meneruskan permintaan Anda.',
           ],
         },
         {
-          h2: '13. Perubahan dan kontak',
+          h2: '14. Perubahan dan kontak',
           paras: [
             'Kami dapat memperbarui kebijakan ini dan akan mengubah tanggal di atas saat melakukannya. Pertanyaan: team@qustomer.id.',
           ],
@@ -367,7 +375,7 @@ export const pagesId: PagesBundle = {
       eyebrow: 'Legal',
       h1: 'Syarat layanan',
       lead: 'Syarat ini mencakup penggunaan website ini dan menjelaskan cara kerja perjanjian layanan kami.',
-      updated: '2026-11-23',
+      updated: '2026-12-07',
       sections: [
         {
           h2: '1. Tentang syarat ini dan bahasa',
@@ -400,31 +408,38 @@ export const pagesId: PagesBundle = {
           ],
         },
         {
-          h2: '6. Hak kekayaan intelektual',
+          h2: '6. Akun terhubung, termasuk TikTok',
+          paras: [
+            'Syarat ini juga berlaku untuk aplikasi Qustomer di app.qustomer.id. Jika Anda menghubungkan akun TikTok atau akun pihak ketiga lainnya, Anda menyatakan berhak melakukannya dan mengizinkan kami mengaksesnya sebatas izin yang Anda berikan, hanya untuk menjalankan layanan.',
+            'Penggunaan TikTok tetap tunduk pada syarat dan kebijakan TikTok. Anda dapat memutuskan hubungan kapan saja. Qustomer tidak berafiliasi dengan dan tidak didukung oleh TikTok.',
+          ],
+        },
+        {
+          h2: '7. Hak kekayaan intelektual',
           paras: [
             'Nama, logo, dan konten website Qustomer adalah milik Qustomer. Anda tidak boleh menyalinnya tanpa izin kami.',
           ],
         },
         {
-          h2: '7. Tanggung jawab',
+          h2: '8. Tanggung jawab',
           paras: [
             'Website disediakan apa adanya. Sejauh diizinkan hukum, kami tidak bertanggung jawab atas kerugian yang timbul dari penggunaan website ini.',
           ],
         },
         {
-          h2: '8. Perubahan syarat',
+          h2: '9. Perubahan syarat',
           paras: [
             'Kami dapat memperbarui syarat ini. Tanggal di atas menunjukkan versi terbaru.',
           ],
         },
         {
-          h2: '9. Hukum yang berlaku dan sengketa',
+          h2: '10. Hukum yang berlaku dan sengketa',
           paras: [
             'Syarat ini tunduk pada hukum Indonesia. Kami berupaya menyelesaikan sengketa secara musyawarah lebih dulu. Jika gagal, sengketa diselesaikan di Pengadilan Negeri Sidoarjo.',
           ],
         },
         {
-          h2: '10. Kontak',
+          h2: '11. Kontak',
           paras: [
             'Qustomer, dioperasikan oleh PT Pilar Antar Informasi, Jaya Harmoni JH4-3, Sidoarjo, Indonesia. Pertanyaan: team@qustomer.id.',
           ],
