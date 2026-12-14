@@ -328,7 +328,7 @@ export const pagesId: PagesBundle = {
           h2: '9. TikTok dan akun terhubung lainnya',
           paras: [
             'Klien bisnis dapat menghubungkan akun TikTok miliknya ke aplikasi Qustomer (app.qustomer.id). Kami hanya menerima data yang diizinkan pemilik akun pada layar izin TikTok, seperti informasi profil dasar dan, hanya jika izin tersebut diberikan, konten, komentar, atau pesan.',
-            'Data TikTok kami gunakan hanya untuk menjalankan fitur yang diminta klien, seperti menampilkan akun yang terhubung dan menangani pertanyaan pelanggan. Kami tidak menjualnya, tidak memakainya untuk iklan, dan tidak membagikannya, kecuali kepada penyedia layanan yang menghosting dan menjalankan layanan ini.',
+            'Data TikTok kami gunakan hanya untuk menjalankan fitur yang diminta klien: menampilkan akun yang terhubung, serta menerbitkan video yang diunggah pengguna ke akun tersebut pada waktu yang dijadwalkan pengguna, dengan caption, privasi, dan pengaturan interaksi yang dipilih pengguna. Kami tidak menjualnya, tidak memakainya untuk iklan, dan tidak membagikannya, kecuali kepada penyedia layanan yang menghosting dan menjalankan layanan ini.',
             'Anda dapat memutuskan hubungan kapan saja di aplikasi Qustomer atau dengan mencabut akses Qustomer di pengaturan TikTok. Untuk meminta penghapusan data TikTok, kirim email ke team@qustomer.id. Kami menghapusnya kecuali hukum mewajibkan kami menyimpannya.',
           ],
         },

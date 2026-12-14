@@ -354,7 +354,7 @@ export const pagesEn: PagesBundle = {
           h2: '9. TikTok and other connected accounts',
           paras: [
             'A business client can connect its TikTok account to the Qustomer app (app.qustomer.id). We receive only the data the account holder authorises on TikTok’s permission screen, such as basic profile information and, only where that permission is granted, content, comments or messages.',
-            'We use TikTok data only to provide the features the client asked for, such as showing the connected account and handling enquiries. We do not sell it, use it for advertising or share it with others, apart from the service providers that host and run the service.',
+            'We use TikTok data only to provide the features the client asked for: showing the connected account, and publishing the videos the user uploads to that account at the time the user schedules, with the caption, privacy and interaction settings the user chooses. We do not sell it, use it for advertising or share it with others, apart from the service providers that host and run the service.',
             'You can disconnect at any time in the Qustomer app or by removing Qustomer’s access in your TikTok settings. To have TikTok data deleted, email team@qustomer.id. We delete it unless the law requires us to keep it.',
           ],
         },
