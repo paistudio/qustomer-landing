@@ -7,30 +7,19 @@ const { t } = Astro.props;
 const h = t.hero;
 ---
 <section id="top" class="relative overflow-hidden" aria-labelledby="hero-title">
-  <div class="container-page grid min-h-[calc(100svh-5rem)] items-center gap-6 py-12 lg:grid-cols-12 lg:py-16">
-    <div class="lg:col-span-7">
+  <div class="container-page grid items-center gap-2 pt-4 pb-3 sm:pt-8 sm:pb-6 lg:min-h-[calc(100svh-5rem)] lg:grid-cols-12 lg:gap-6 lg:py-16">
+    <div class="text-center lg:col-span-7 lg:text-left">
       <p class="eyebrow">{h.eyebrow}</p>
       <h1 id="hero-title" class="h1 mt-4 text-4xl! leading-[1.05] sm:text-6xl! lg:text-7xl!">{h.h1}</h1>
-      <p class="lead mt-7 max-w-xl">{h.lead}</p>
-      <div class="mt-10 flex flex-wrap items-center gap-3">
+      <p class="lead mx-auto mt-4 max-w-xl sm:mt-7 lg:mx-0">{h.lead}</p>
+      <div class="mt-6 flex flex-wrap items-center justify-center gap-3 sm:mt-10 lg:justify-start">
         <a href={bookPath(t.lang)} class="btn-primary">{h.primary}</a>
         <a href="#process" class="btn-ghost">{h.secondary}</a>
       </div>
-      <ul class="mt-12 flex flex-wrap items-baseline gap-x-6 gap-y-2 text-base font-semibold text-ink-muted">
-        {h.differ.map((d, i) => i === h.differ.length - 1 ? (
-          <li class="relative text-brand-600">
-            <span>{d}</span>
-            <!-- Hand-drawn underline: draws itself once on load (static when motion is reduced). -->
-            <svg class="absolute -bottom-2.5 left-0 h-2.5 w-full" viewBox="0 0 200 12" preserveAspectRatio="none" fill="none" aria-hidden="true">
-              <path class="underline-draw" d="M3 8 C 38 3, 66 11, 102 6 S 168 3, 197 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" pathLength="1" vector-effect="non-scaling-stroke" />
-            </svg>
-          </li>
-        ) : <li>{d}</li>)}
-      </ul>
     </div>
 
     <!-- Lane: the 3D traveler bubble starts here. Static bubbles show until (or unless) the 3D scene loads. -->
-    <div class="relative min-h-72 lg:col-span-5 lg:min-h-[28rem]" aria-hidden="true">
+    <div class="relative hidden lg:col-span-5 lg:block lg:min-h-[28rem]" aria-hidden="true">
       <div
         data-bubble-anchor
         data-hold

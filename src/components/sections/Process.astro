@@ -8,30 +8,30 @@ const p = t.process;
 <section id="process" class="section" aria-labelledby="process-title">
   <div class="container-page">
     <!-- Header: statement left, supporting line right. Steps run horizontally below. -->
-    <div class="grid items-end gap-x-16 gap-y-8 lg:grid-cols-12">
+    <div class="grid items-end gap-x-16 gap-y-3 sm:gap-y-8 lg:grid-cols-12">
       <div class="lg:col-span-8">
         <p class="eyebrow">{p.eyebrow}</p>
-        <h2 id="process-title" class="h2 mt-5 max-w-3xl">{p.h2}</h2>
+        <h2 id="process-title" class="h2 mt-3 max-w-3xl sm:mt-5">{p.h2}</h2>
       </div>
       <p class="lead lg:col-span-4 lg:pb-2">{p.lead}</p>
     </div>
 
-    <ol class="mt-20 grid gap-x-10 gap-y-16 sm:mt-24 sm:grid-cols-2 lg:grid-cols-4">
+    <ol class="mt-6 grid gap-x-10 gap-y-4 sm:gap-y-16 sm:mt-24 sm:grid-cols-2 lg:grid-cols-4">
       {p.steps.map((s, i) => (
-        <li class="border-t border-ink pt-8">
+        <li class="border-t border-ink pt-3 sm:pt-8">
           <span class="font-display text-lg text-ink-muted tabular-nums" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
-          <h3 class="mt-10 font-display text-2xl tracking-tight">{s.t}</h3>
-          <p class="mt-4 leading-relaxed text-ink-muted text-pretty">{s.d}</p>
-          <span class="mt-8 inline-flex rounded-full border border-line px-3.5 py-1.5 text-sm font-semibold">{s.tag}</span>
+          <h3 class="mt-3 sm:mt-10 font-display text-2xl tracking-tight">{s.t}</h3>
+          <p class="mt-2 sm:mt-4 leading-relaxed text-ink-muted text-pretty">{s.d}</p>
+          <span class="mt-2 sm:mt-8 inline-flex rounded-full border border-line px-3.5 py-1.5 text-sm font-semibold">{s.tag}</span>
         </li>
       ))}
     </ol>
 
     <!-- Who does what: two halves paired with a "+". -->
-    <div class="mt-24 sm:mt-32">
+    <div class="mt-10 sm:mt-32">
       <h3 class="font-display text-3xl">{p.rolesTitle}</h3>
-      <div class="mt-12 rounded-3xl border border-line p-8 sm:p-12">
-      <div class="relative grid gap-x-16 gap-y-14 md:grid-cols-2">
+      <div class="mt-4 rounded-3xl border border-line p-5 sm:mt-12 sm:p-12">
+      <div class="relative grid gap-x-16 gap-y-7 sm:gap-y-14 md:grid-cols-2">
         {[p.we, p.you].map((col, i) => (
           <div class={i === 0 ? 'md:pr-8' : 'md:pl-8'}>
             <div class="flex flex-wrap items-center gap-x-4 gap-y-3">
@@ -48,7 +48,7 @@ const p = t.process;
               </span>
               <span class="text-ink-muted">{col.sub}</span>
             </div>
-            <ul class="mt-10 space-y-6">
+            <ul class="mt-4 space-y-3 sm:mt-10 sm:space-y-6">
               {col.items.map((x) => (
                 <li class="flex items-start gap-4">
                   <span class={`mt-0.5 grid size-6 shrink-0 place-items-center rounded-full ${i === 0 ? 'bg-brand-600 text-white' : 'bg-brand-50 text-brand-600'}`} aria-hidden="true">
@@ -65,14 +65,14 @@ const p = t.process;
       </div>
     </div>
 
-    <!-- What we shape: tinted tiles. -->
-    <div class="mt-24 sm:mt-32">
+    <!-- What we shape: compact rows. -->
+    <div class="mt-10 sm:mt-32">
       <h3 class="font-display text-3xl">{p.tailorTitle}</h3>
-      <ul class="mt-12 grid grid-cols-2 gap-4 sm:gap-5 lg:grid-cols-4">
+      <ul class="mt-4 grid border-t border-line sm:mt-10 sm:grid-cols-2 sm:gap-x-16">
         {p.tailor.map((x, i) => (
-          <li class="flex min-h-36 flex-col justify-between rounded-2xl bg-surface-alt p-6 sm:p-7">
+          <li class="flex items-baseline gap-4 border-b border-line py-3 sm:py-4">
             <span class="font-display text-sm text-ink-muted tabular-nums" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
-            <span class="font-display text-xl leading-snug">{x}</span>
+            <span class="font-display text-lg leading-snug">{x}</span>
           </li>
         ))}
       </ul>

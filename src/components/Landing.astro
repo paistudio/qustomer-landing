@@ -2,6 +2,7 @@
 import Base from '@/layouts/Base.astro';
 import BubbleCanvas from '@/components/BubbleCanvas.astro';
 import Hero from '@/components/sections/Hero.astro';
+import Video from '@/components/sections/Video.astro';
 import Channels from '@/components/sections/Channels.astro';
 import Assistant from '@/components/sections/Assistant.astro';
 import Funnel from '@/components/sections/Funnel.astro';
@@ -32,6 +33,7 @@ const faqLd = {
 >
   <BubbleCanvas cloud={t.hero.cloud} />
   <Hero t={t} />
+  <Video t={t} />
   <Channels t={t} />
   <Assistant t={t} />
   <Funnel t={t} />

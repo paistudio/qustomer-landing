@@ -1,0 +1,29 @@
+---
+import { getImage } from 'astro:assets';
+import type { Copy } from '@/i18n/en';
+import posterEn from '@/assets/video/poster-en.png';
+import posterId from '@/assets/video/poster-id.png';
+
+interface Props { t: Copy }
+const { t } = Astro.props;
+const v = t.video;
+const poster = await getImage({ src: t.lang === 'id' ? posterId : posterEn, width: 1280, format: 'webp' });
+---
+<!-- z-35 keeps the video above the fixed 3D bubble canvas (z-30) and below the header (z-40). -->
+<section id="video" class="relative z-35 bg-surface pb-10 sm:pb-28" aria-label={v.label}>
+  <div class="container-page">
+    <!-- Nothing but the poster loads until the visitor presses play. -->
+    <video
+      class="aspect-video w-full rounded-3xl border border-line bg-surface-alt shadow-(--shadow-card)"
+      controls
+      playsinline
+      preload="none"
+      width="1280"
+      height="720"
+      poster={poster.src}
+      aria-label={v.label}
+    >
+      <source src={`/video/qustomer-${t.lang}.mp4`} type="video/mp4" />
+    </video>
+  </div>
+</section>

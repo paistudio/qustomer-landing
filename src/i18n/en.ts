@@ -6,11 +6,11 @@ export const en = {
   ogLocale: 'en_US',
   langName: 'English',
   meta: {
-    title: 'Lead Handling Team for WhatsApp & Customer Chats | Qustomer',
+    title: 'WhatsApp Lead Management & Follow-Up Service | Qustomer',
     description:
-      'Qustomer is the team that sets up and runs your WhatsApp, website, social and email enquiries around your process. Fast replies, booking and follow-up.',
+      'We set up and run your WhatsApp lead management: fast replies, customer follow-up and appointment booking for clinics, property and education businesses.',
   },
-  a11y: { skip: 'Skip to content', langSwitch: 'Language', mainNav: 'Main' },
+  a11y: { skip: 'Skip to content', langSwitch: 'Language', mainNav: 'Main', menu: 'Menu' },
   nav: [
     { label: 'What we do', href: '/what-we-do' },
     { label: 'How we work', href: '#process' },
@@ -20,10 +20,9 @@ export const en = {
   cta: 'Book a call',
 
   hero: {
-    eyebrow: 'The leads & chat team for service businesses',
-    h1: 'We reply, book, and follow up on your customer chats.',
+    eyebrow: 'The WhatsApp lead team for service businesses',
+    h1: 'We reply, book, and follow up on your WhatsApp chats.',
     lead: 'A team that works inside your WhatsApp, website, Instagram and email. With you, not instead of you.',
-    differ: ['Not an agency.', 'Not a contractor.', 'Not just a tool.', 'Part of your team.'],
     primary: 'Book a discovery call',
     secondary: 'How we work',
     cloud: [
@@ -41,6 +40,10 @@ export const en = {
       { tag: 'Website', msg: 'Do you offer a trial?' },
     ] as Msg[],
     anchor: { tag: 'WhatsApp', msg: 'Hi, can I book a visit this Saturday?' } as Msg,
+  },
+
+  video: {
+    label: 'Video: how the Qustomer managed service works',
   },
 
   channels: {
@@ -67,7 +70,7 @@ export const en = {
   },
 
   assistant: {
-    h2: 'Our team on the front line, with an assistant to help',
+    h2: 'A WhatsApp assistant, run by our team',
     items: [
       { t: 'Answers common questions', d: 'From answers you approved. Never guesses.' },
       { t: 'Follows up on schedule', d: 'A nudge when leads go quiet, never at night.' },
@@ -81,7 +84,7 @@ export const en = {
   },
 
   funnel: {
-    h2: 'From first message to booked, and past it',
+    h2: 'Lead follow-up from first message to booked',
     lead: 'Follow one enquiry down the funnel. We shape the stages to your own sales process, and handle, track and show you every step.',
     step: 'Step',
     stages: [
@@ -134,6 +137,9 @@ export const en = {
     talk: 'Prefer to talk? Book a discovery call',
     items: [
       { q: 'Is Qustomer software or a service?', a: 'A service. You do not buy software or learn a new tool. We set up the system for your business and run your customer conversations with you.' },
+      { q: 'Is this a WhatsApp chatbot service?', a: 'A chatbot is one part of it. Our assistant answers common questions from information you approve, and our team sets it up, runs it and follows up on your leads day to day.' },
+      { q: 'How is this different from a WhatsApp CRM?', a: 'A CRM is software your team has to fill in and operate. With Qustomer you get the customer record and the people who work it: replies, follow-ups and booking are handled with you.' },
+      { q: 'Which businesses is it for?', a: 'Service businesses in Indonesia where a conversation comes before the sale: beauty and wellness clinics, property, courses and schools, home and professional services.' },
       { q: 'Can you fit this to our business process?', a: 'Yes, that is the job. We start from how you already work and set up the channels, answers, schedules and handover rules to match. If something does not fit, we change the setup, not your process.' },
       { q: 'Which channels do you support?', a: 'WhatsApp is our main channel, through the official WhatsApp Business Platform. Website forms and chat, social media and email are saved into the same customer record.' },
       { q: 'Will the assistant say things I have not approved?', a: 'No. It answers only from information you approve, such as services, hours and FAQs. If it does not know, it hands over to your team instead of guessing.' },

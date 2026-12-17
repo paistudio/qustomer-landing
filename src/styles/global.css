@@ -68,9 +68,19 @@
   [data-play][data-in] :is(.rise, .pop) { animation-play-state: running; }
 }
 
-/* Hand-drawn underline that draws itself once. */
-.underline-draw { stroke-dasharray: 1; stroke-dashoffset: 0; }
-@keyframes draw { from { stroke-dashoffset: 1; } }
-@media (prefers-reduced-motion: no-preference) {
-  .underline-draw { animation: draw 0.9s ease-out 0.7s both; }
+/* Phones: a smaller type scale and tighter section padding, so pages are quicker to scroll. Desktop is unchanged.
+   Utilities read these variables, so headings, leads and large lists all step down together. */
+@media (max-width: 639px) {
+  :root {
+    --text-sm: 0.8125rem; /* 13px */
+    --text-base: 0.875rem; /* 14px */
+    --text-lg: 0.9375rem;
+    --text-xl: 1rem;
+    --text-2xl: 1.125rem;
+    --text-3xl: 1.3125rem;
+    --text-4xl: 1.5rem;
+  }
+  body { font-size: 0.875rem; }
+  .section { padding-block: 2.5rem; }
+  input, textarea, select { font-size: 1rem; } /* below 16px iOS zooms into the field */
 }

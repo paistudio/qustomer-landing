@@ -6,11 +6,11 @@ export const id: Copy = {
   ogLocale: 'id_ID',
   langName: 'Bahasa Indonesia',
   meta: {
-    title: 'Tim Penanganan Leads WhatsApp & Chat Pelanggan | Qustomer',
+    title: 'Jasa Chatbot & Follow Up Customer WhatsApp | Qustomer',
     description:
-      'Qustomer adalah tim yang menyiapkan dan menjalankan chat WhatsApp, website, media sosial, dan email Anda sesuai proses bisnis. Balas cepat, booking, follow-up.',
+      'Jasa chatbot WhatsApp yang disiapkan dan dijalankan tim kami: balas chat, follow up customer, dan booking untuk klinik, properti, kursus, dan bisnis jasa.',
   },
-  a11y: { skip: 'Langsung ke konten', langSwitch: 'Bahasa', mainNav: 'Utama' },
+  a11y: { skip: 'Langsung ke konten', langSwitch: 'Bahasa', mainNav: 'Utama', menu: 'Menu' },
   nav: [
     { label: 'Layanan kami', href: '/id/layanan-kami' },
     { label: 'Cara kerja', href: '#process' },
@@ -20,10 +20,9 @@ export const id: Copy = {
   cta: 'Jadwalkan call',
 
   hero: {
-    eyebrow: 'Tim leads & chat untuk bisnis jasa',
-    h1: 'Kami balas, booking, dan follow-up chat pelanggan Anda.',
+    eyebrow: 'Tim chat & leads WhatsApp untuk bisnis jasa',
+    h1: 'Kami balas, booking, dan follow up chat WhatsApp pelanggan Anda.',
     lead: 'Tim yang bekerja di dalam WhatsApp, website, Instagram, dan email Anda. Bersama Anda, bukan menggantikan Anda.',
-    differ: ['Bukan agensi.', 'Bukan kontraktor.', 'Bukan sekadar tools.', 'Bagian dari tim Anda.'],
     primary: 'Jadwalkan discovery call',
     secondary: 'Cara kerja kami',
     cloud: [
@@ -41,6 +40,10 @@ export const id: Copy = {
       { tag: 'Website', msg: 'Ada sesi percobaan?' },
     ],
     anchor: { tag: 'WhatsApp', msg: 'Halo, bisa booking kunjungan hari Sabtu?' },
+  },
+
+  video: {
+    label: 'Video: cara kerja layanan Qustomer',
   },
 
   channels: {
@@ -67,7 +70,7 @@ export const id: Copy = {
   },
 
   assistant: {
-    h2: 'Tim kami di garis depan, dibantu asisten',
+    h2: 'Chatbot WhatsApp yang dijalankan tim kami',
     items: [
       { t: 'Menjawab pertanyaan umum', d: 'Dari jawaban yang Anda setujui. Tidak mengarang.' },
       { t: 'Follow-up terjadwal', d: 'Sapaan saat lead diam, tidak di malam hari.' },
@@ -81,7 +84,7 @@ export const id: Copy = {
   },
 
   funnel: {
-    h2: 'Dari pesan pertama sampai terjadwal, dan setelahnya',
+    h2: 'Follow up customer dari chat pertama sampai booking',
     lead: 'Ikuti satu pertanyaan pelanggan menuruni funnel. Tahapannya kami sesuaikan dengan proses penjualan Anda, dan setiap langkah kami tangani, catat, serta tunjukkan kepada Anda.',
     step: 'Langkah',
     stages: [
@@ -134,6 +137,9 @@ export const id: Copy = {
     talk: 'Lebih suka bicara? Jadwalkan discovery call',
     items: [
       { q: 'Qustomer itu software atau layanan?', a: 'Layanan. Anda tidak membeli software atau belajar tool baru. Kami menyiapkan sistem untuk bisnis Anda dan menjalankan percakapan pelanggan bersama Anda.' },
+      { q: 'Apakah ini jasa chatbot WhatsApp?', a: 'Chatbot adalah salah satu bagiannya. Asisten kami menjawab pertanyaan umum dari informasi yang Anda setujui, lalu tim kami menyiapkan, menjalankan, dan melakukan follow up leads Anda setiap hari.' },
+      { q: 'Apa bedanya dengan aplikasi CRM WhatsApp?', a: 'CRM adalah software yang harus diisi dan dijalankan tim Anda. Di Qustomer, Anda mendapat catatan pelanggan sekaligus orang yang mengerjakannya: balasan, follow up, dan booking ditangani bersama Anda.' },
+      { q: 'Cocok untuk bisnis apa?', a: 'Bisnis jasa di Indonesia yang penjualannya diawali percakapan: klinik kecantikan dan wellness, properti, kursus dan sekolah, serta jasa rumah dan profesional.' },
       { q: 'Bisakah disesuaikan dengan proses bisnis kami?', a: 'Bisa, itulah tugas kami. Kami mulai dari cara Anda bekerja saat ini, lalu menyiapkan channel, jawaban, jadwal, dan aturan serah terima agar cocok. Jika ada yang tidak pas, kami ubah pengaturannya, bukan proses Anda.' },
       { q: 'Channel apa saja yang didukung?', a: 'WhatsApp adalah channel utama kami, lewat WhatsApp Business Platform resmi. Form dan chat website, media sosial, dan email disimpan ke catatan pelanggan yang sama.' },
       { q: 'Apakah asisten akan mengatakan hal yang belum saya setujui?', a: 'Tidak. Asisten hanya menjawab dari informasi yang Anda setujui, seperti layanan, jam buka, dan FAQ. Jika tidak tahu, ia meneruskan ke tim Anda, bukan menebak.' },

@@ -69,7 +69,7 @@ Max line length: `max-w-2xl` for text blocks (~65ch).
 - **CTA band** — `bg-brand-600` panel, white H2, `brand-100` support text, white button.
 
 ## Section order (narrative)
-Hero → Channels (one record) → Assistant → Funnel (how it works) → Team (not an agency) → FAQ → Final CTA → Footer. Social proof and pricing are intentionally absent until real proof exists (see `docs/QUSTOMER.md`).
+Hero → Video (how we work, one file per language in `public/video/`) → Channels (one record) → Assistant → Funnel (how it works) → Team (not an agency) → FAQ → Final CTA → Footer. Social proof and pricing are intentionally absent until real proof exists (see `docs/QUSTOMER.md`).
 
 ## 3D bubbles (brand motif)
 The icon is a rounded speech bubble; the site echoes it in 3D. Colors come from tokens: blue, white, mint, pale blue.

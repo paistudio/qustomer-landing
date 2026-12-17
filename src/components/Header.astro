@@ -38,11 +38,30 @@ const navHref = (h: string) => (localized || h.startsWith('/') ? h : `${home}${h
         <span aria-hidden="true">{lang.toUpperCase()}</span>
       </a>
       <a href={bookPath(lang)} class="btn-primary hidden min-h-9! px-4! py-1.5! sm:inline-flex">{t.cta}</a>
+
+      <!-- Mobile menu: native <details>, so it opens without JavaScript. -->
+      <details class="group md:hidden" data-menu>
+        <summary class="grid size-11 cursor-pointer list-none place-items-center rounded-xl border border-line bg-surface [&::-webkit-details-marker]:hidden" aria-label={t.a11y.menu}>
+          <svg viewBox="0 0 24 24" class="size-5 group-open:hidden" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+          <svg viewBox="0 0 24 24" class="hidden size-5 group-open:block" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+        </summary>
+        <div class="absolute inset-x-3 top-full rounded-2xl border border-line bg-surface p-3 shadow-(--shadow-card) sm:inset-x-4">
+          <ul class="font-display text-lg">
+            {t.nav.map((n) => <li><a href={navHref(n.href)} class="flex min-h-11 items-center rounded-xl px-3 hover:bg-surface-alt">{n.label}</a></li>)}
+          </ul>
+          <a href={bookPath(lang)} class="btn-primary mt-2 w-full sm:hidden">{t.cta}</a>
+        </div>
+      </details>
     </div>
   </nav>
 </header>
 
 <script>
+  // Close the mobile menu after picking a link (same-page anchors would otherwise leave it open).
+  document.querySelectorAll<HTMLDetailsElement>('[data-menu]').forEach((d) => {
+    d.addEventListener('click', (e) => { if ((e.target as HTMLElement).closest('a')) d.open = false; });
+  });
+
   // Remember an explicit language choice so `/` stops auto-redirecting.
   document.querySelectorAll<HTMLAnchorElement>('[data-lang]').forEach((a) => {
     a.addEventListener('click', () => {

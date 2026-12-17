@@ -259,9 +259,6 @@ const SLOTS_WIDE: [number, number][] = [
   [0.58, 0.16], [0.78, 0.1], [0.93, 0.26], [0.64, 0.36], [0.97, 0.58], [0.68, 0.66],
   [0.8, 0.8], [0.95, 0.9], [0.7, 0.94], [0.6, 0.92], [0.98, 0.4], [0.5, 0.07],
 ];
-const SLOTS_NARROW: [number, number][] = [
-  [0.14, 0.93], [0.52, 0.9], [0.88, 0.94], [0.3, 1.0], [0.74, 1.02], [0.9, 0.97], [0.08, 0.97], [0.94, 0.12],
-];
 
 export async function mountScene(canvas: HTMLCanvasElement): Promise<void> {
   const cloudMsgs: Msg[] = JSON.parse(canvas.dataset.cloud ?? '[]');
@@ -274,7 +271,7 @@ export async function mountScene(canvas: HTMLCanvasElement): Promise<void> {
   renderer.setClearColor(0x000000, 0);
   renderer.localClippingEnabled = true;
   // Hides cloud bubbles below the top edge of the section after the hero, as if that section covered them.
-  const occluder = document.getElementById('channels');
+  const occluder = document.getElementById('video');
   const cover = new Plane();
   const camPos = new Vector3();
   const coverNormal = new Vector3();
@@ -330,6 +327,15 @@ export async function mountScene(canvas: HTMLCanvasElement): Promise<void> {
   const traveler = new Bubble(geos[0] as ExtrudeGeometry, palettes.blue, startMsg);
   scene.add(traveler.group);
 
+  // Stacked (narrow) layouts have no travelling bubble: every lane and funnel tier keeps its own bubble instead.
+  const fixed = anchorEls.map((el) => {
+    const theirs = el.dataset.side !== 'assistant';
+    const b = new Bubble(geos[theirs ? 0 : 1] as ExtrudeGeometry, theirs ? palettes.blue : palettes.mint, { tag: el.dataset.tag ?? '', msg: el.dataset.msg ?? '' });
+    b.group.visible = false;
+    scene.add(b.group);
+    return b;
+  });
+
   // Reply: a second bubble (other speaker, mint, tail on the right) that pops in beside the traveler when its lane
   // scrolls into view, as if the assistant just answered. Placed by a `[data-reply-anchor]` element.
   const replyEl = document.querySelector<HTMLElement>('[data-reply-anchor]');
@@ -377,12 +383,12 @@ export async function mountScene(canvas: HTMLCanvasElement): Promise<void> {
     camera.aspect = w / h;
     camera.position.z = h / 2 / Math.tan((FOV * Math.PI) / 360);
     camera.updateProjectionMatrix();
-    const slots = narrow ? SLOTS_NARROW : SLOTS_WIDE;
+    const slots = SLOTS_WIDE;
     cloud.forEach((c, i) => {
       const s = slots[i % slots.length] as [number, number];
       c.bx = (s[0] - 0.5) * w;
       c.by = (0.5 - s[1]) * h;
-      c.on = i < slots.length;
+      c.on = !narrow && i < slots.length; // phones: no bubbles in the hero
     });
     readAnchors();
   }
@@ -471,8 +477,31 @@ export async function mountScene(canvas: HTMLCanvasElement): Promise<void> {
     let trI = -1; // anchor the traveler is in (or leaving)
     let trE = 0; // 0 = in that lane, 1 = arrived at the next one
     const n = anchors.length;
-    if (n > 0) {
-      const followY = sy + h * (narrow ? 0.62 : 0.5);
+    let fixedOn = false;
+    // Phones: lane bubbles at 70% of full size (about 180px wide).
+    const phoneScale = 0.7 * Math.min(1, (w - 48) / 280);
+    if (narrow) {
+      traveler.group.visible = false;
+      tv.ready = false; // snap back into place if the window is widened again
+      const followY = sy + h * 0.62;
+      let st = -1;
+      fixed.forEach((b, j) => {
+        const a = anchors[j] as Anchor;
+        const y = a.y - sy;
+        // The hero lane is not shown on phones.
+        const visible = !anchorEls[j]?.closest('#top') && y > -H && y < h + H;
+        b.group.visible = visible;
+        if (a.stage !== null && a.y <= followY) st = a.stage;
+        if (!visible) return;
+        fixedOn = true;
+        b.group.position.set(a.x - scrollX - w / 2, h / 2 - y + Math.sin(now * 0.0012 + j) * 4, 90);
+        b.group.rotation.set(Math.cos(now * 0.0009 + j) * 0.06, Math.sin(now * 0.001 + j) * 0.14, 0);
+        b.group.scale.setScalar(phoneScale);
+      });
+      setStage(st);
+    } else if (n > 0) {
+      fixed.forEach((b) => { b.group.visible = false; });
+      const followY = sy + h * 0.5;
       let i = -1;
       for (let j = 0; j < n; j++) if ((anchors[j] as Anchor).y <= followY) i = j;
       const a0 = anchors[0] as Anchor, aN = anchors[n - 1] as Anchor;
@@ -494,7 +523,7 @@ export async function mountScene(canvas: HTMLCanvasElement): Promise<void> {
       const yPage = clamp(yv, a0.y, aN.y);
       const targetX = x - scrollX - w / 2;
       const targetY = h / 2 - (yPage - sy);
-      const targetS = narrow ? Math.max(sc, 0.85) * 0.66 * 1.05 : sc * k * 1.05;
+      const targetS = sc * k * 1.05;
       if (!tv.ready) { tv.x = targetX; tv.y = targetY; tv.s = targetS; tv.ready = true; }
       tv.x = lerp(tv.x, targetX, damp);
       tv.y = lerp(tv.y, targetY, damp);
@@ -541,14 +570,14 @@ export async function mountScene(canvas: HTMLCanvasElement): Promise<void> {
       const rsy = replyAnchor.y - sy;
       const offscreen = rsy < -H || rsy > h + H;
       // Pops right after the traveler arrives in this lane (once the lane is on screen); hides when it leaves.
-      const landed = (trI === replyLaneIdx && trE < 0.5) || (trI === replyLaneIdx - 1 && trE >= 0.95);
+      const landed = narrow || (trI === replyLaneIdx && trE < 0.5) || (trI === replyLaneIdx - 1 && trE >= 0.95);
       if (offscreen || !landed) popStart = -1;
       else if (popStart < 0 && rsy < h * 0.95) popStart = now + 120;
       const p = popStart < 0 ? 0 : clamp((now - popStart) / 520, 0, 1);
       reply.group.visible = p > 0 && !offscreen;
       replyOn = !offscreen;
       if (reply.group.visible) {
-        const rs = narrow ? Math.max(replyAnchor.scale, 0.85) * 0.66 * 1.05 : replyAnchor.scale * k * 1.05;
+        const rs = narrow ? 0.7 * Math.min(1, (w - 48) / 280) : replyAnchor.scale * k * 1.05;
         const bob = Math.sin(now * 0.0012 + 2) * 6;
         reply.group.position.set(replyAnchor.x - scrollX - w / 2 + pointer.x * 10, h / 2 - rsy + bob, 90);
         reply.group.rotation.set(Math.cos(now * 0.0009 + 1) * 0.08 - pointer.y * 0.1, Math.sin(now * 0.001 + 1) * 0.2 + pointer.x * 0.18, (1 - p) * 0.25);
@@ -557,7 +586,7 @@ export async function mountScene(canvas: HTMLCanvasElement): Promise<void> {
     }
 
     renderer.render(scene, camera);
-    if ((heroOn || travelerOn || travelerBusy || replyOn) && !document.hidden) raf = requestAnimationFrame(frame);
+    if ((heroOn || travelerOn || travelerBusy || fixedOn || replyOn) && !document.hidden) raf = requestAnimationFrame(frame);
   }
 
   function kick() {

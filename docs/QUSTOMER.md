@@ -48,6 +48,14 @@ Target clients: service businesses with consultation-led sales (clinics, propert
 - **Login:** `/login` is a superadmin sign-in **prototype** (noindex, excluded from sitemap and robots). No auth is wired; the form is intercepted client-side. Build real auth later.
 - **Prototype state:** copy is real draft copy, but nothing is functional (no forms, no backend). The CTA is a `mailto:` placeholder.
 
+## SEO keywords (researched 2026-12-17)
+Source: Google autocomplete (ID). Search volumes not checked (Ahrefs plan has no keyword data).
+- **Home ID:** jasa chatbot WhatsApp, follow up customer (WhatsApp), leads WhatsApp, booking.
+- **Home EN:** WhatsApp lead management, lead follow-up service.
+- **FAQ:** jasa chatbot WhatsApp, CRM WhatsApp, business types (klinik kecantikan, properti, kursus).
+- **Guide candidates (not built):** cara follow up customer lewat WA, CRM untuk klinik, cara membalas chat customer dengan baik, WhatsApp Business API resmi.
+- **Avoid:** "admin chat" (job seekers), "aplikasi booking" (hotels), "auto reply WhatsApp gratis" (DIY).
+
 ## Booking
 Every CTA (header, hero, closing CTA) goes to `/book-discovery-call` (EN) or `/id/jadwalkan-discovery-call` (ID), via `bookPath(lang)` in `src/config/site.ts`. The page embeds the Cal.com event `paistudio/qustomer-discovery-call` (third-party script, loaded only there, on idle). Privacy policy mentions Cal.com. Contact email remains in the footer and on the book page as a fallback.
 
