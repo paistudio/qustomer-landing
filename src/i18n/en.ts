@@ -237,6 +237,7 @@ export const en = {
           { label: 'Beauty and wellness clinics', href: '/industries/beauty-wellness' },
           { label: 'Education and courses', href: '/industries/education' },
           { label: 'Lead response time guide', href: '/guides/lead-response-time' },
+          { label: 'WhatsApp follow-up guide', href: '/guides/follow-up-customers-on-whatsapp' },
         ],
       },
       {

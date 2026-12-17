@@ -263,6 +263,87 @@ export const pagesId: PagesBundle = {
       ],
     },
     {
+      key: 'followUpGuide',
+      slug: 'panduan/cara-follow-up-customer-lewat-wa',
+      kind: 'guide',
+      metaTitle: 'Cara Follow Up Customer Lewat WA | Qustomer',
+      description: 'Cara follow up customer lewat WA: kapan mengirim, apa yang ditulis, contoh pesan yang bisa disesuaikan, dan aturan template 24 jam.',
+      label: 'Panduan follow up lewat WA',
+      eyebrow: 'Panduan',
+      h1: 'Cara follow up customer lewat WA',
+      lead: 'Follow up yang baik itu singkat, menyinggung hal yang benar-benar ditanyakan pelanggan, dan memudahkan langkah berikutnya. Berikut kapan mengirim dan apa yang ditulis.',
+      sections: [
+        {
+          h2: 'Sebelum mengirim pesan',
+          items: [
+            { t: 'Baca chat terakhir', d: 'Pahami apa yang pelanggan tanyakan, apa yang sudah Anda jawab, dan apa yang belum selesai.' },
+            { t: 'Punya satu alasan', d: 'Pertanyaan yang belum terjawab, jadwal yang kosong, atau info yang Anda janjikan. “Sekadar menanyakan kabar” tidak memberi mereka bahan untuk menjawab.' },
+            { t: 'Tanyakan satu hal', d: 'Pertanyaan yang bisa dijawab dengan beberapa kata lebih mudah dibalas daripada pesan panjang.' },
+            { t: 'Pastikan Anda boleh menghubungi', d: 'Follow up orang yang menghubungi Anda atau setuju dihubungi, dan berhenti saat mereka memintanya.' },
+          ],
+        },
+        {
+          h2: 'Kapan waktu follow up',
+          paras: [
+            'Tidak ada waktu yang cocok untuk semua bisnis. Jadwal di bawah ini titik awal: sesuaikan dengan lama pelanggan Anda biasanya mengambil keputusan.',
+          ],
+        },
+        {
+          h2: 'Jadwal sederhana untuk memulai',
+          items: [
+            { t: 'Hari yang sama', d: 'Kirim yang Anda janjikan, misalnya daftar harga, lokasi, atau jadwal yang tersedia.' },
+            { t: 'Keesokan harinya', d: 'Jika belum ada balasan, ajukan satu pertanyaan yang mudah. Tidak jauh dari pesan terakhir mereka juga menjaga Anda tetap dalam jendela 24 jam yang dijelaskan di bawah.' },
+            { t: 'Tiga sampai empat hari kemudian', d: 'Tambahkan sesuatu yang berguna: jawaban atas keraguan yang umum, atau jadwal baru.' },
+            { t: 'Sekitar seminggu kemudian', d: 'Tutup dengan sopan dan biarkan pintu tetap terbuka. Setelah itu, tunggu mereka atau tunggu alasan yang jelas untuk menulis lagi.' },
+          ],
+        },
+        {
+          h2: 'Contoh chat follow up customer',
+          paras: [
+            'Ganti kata dalam kurung siku dan pakai gaya bahasa Anda sendiri.',
+          ],
+        },
+        {
+          h2: 'Enam pesan yang bisa disesuaikan',
+          items: [
+            { t: 'Setelah bertanya harga', d: '“Halo Kak [nama], saya [nama Anda] dari [bisnis]. Kemarin Kakak menanyakan [layanan]. Boleh saya bantu jelaskan pilihan yang sesuai kebutuhan Kakak?”' },
+            { t: 'Belum membalas setelah diberi info', d: '“Halo Kak [nama], apakah info tentang [layanan] sudah diterima? Kalau ada yang kurang jelas, silakan tanyakan di sini.”' },
+            { t: 'Menawarkan jadwal', d: '“Halo Kak [nama], ada jadwal kosong [hari] pukul [jam] dan [hari] pukul [jam]. Mana yang lebih pas untuk Kakak?”' },
+            { t: 'Setelah kunjungan atau konsultasi', d: '“Halo Kak [nama], terima kasih sudah datang hari ini. Apakah ada yang ingin ditanyakan dari obrolan tadi?”' },
+            { t: 'Tidak datang sesuai janji', d: '“Halo Kak [nama], hari ini kita belum sempat bertemu. Tidak apa-apa. Mau kami bantu pilih jadwal lain?”' },
+            { t: 'Menutup dengan sopan', d: '“Halo Kak [nama], saya cukupkan dulu agar tidak memenuhi chat Kakak. Kalau ingin melanjutkan, silakan kirim pesan kapan saja.”' },
+          ],
+        },
+        {
+          h2: 'Aturan 24 jam di WhatsApp Business Platform',
+          paras: [
+            'Jika Anda memakai WhatsApp Business Platform (API), Anda bisa membalas dengan pesan bebas selama 24 jam setelah pesan terakhir dari pelanggan. Setiap pesan baru dari pelanggan memulai ulang jendela tersebut.',
+            'Setelah jendela tertutup, percakapan hanya bisa Anda mulai lagi dengan template pesan yang sudah disetujui WhatsApp. Pelanggan juga harus sudah memberikan persetujuan (opt-in). Siapkan template untuk follow up rutin sebelum Anda membutuhkannya.',
+          ],
+        },
+        {
+          h2: 'Kebiasaan yang perlu dihindari',
+          items: [
+            { t: 'Mengirim teks yang sama ke semua orang', d: 'Terasa seperti broadcast dan bisa membuat nomor Anda diblokir atau dilaporkan.' },
+            { t: 'Mengirim pesan berkali-kali', d: 'Beberapa pesan beruntun menambah tekanan tanpa menambah informasi.' },
+            { t: 'Menulis larut malam', d: 'Kirim pada jam ketika Anda juga merasa pantas menelepon.' },
+            { t: 'Hanya mengandalkan ingatan', d: 'Catat tanggal follow up berikutnya untuk setiap chat yang belum selesai, dan siapa yang mengirimnya.' },
+          ],
+        },
+        {
+          h2: 'Di mana kami berperan',
+          paras: [
+            'Melakukan ini untuk beberapa chat itu mudah. Melakukannya untuk setiap leads, setiap minggu, itu bagian yang sulit. Itulah pekerjaan kami: menyiapkan balasan, pengingat, dan follow up sesuai proses Anda, lalu menjalankannya bersama Anda.',
+          ],
+        },
+      ],
+      faq: [
+        { q: 'Berapa kali sebaiknya follow up customer?', a: 'Dua atau tiga kali follow up setelah jawaban pertama adalah titik awal yang wajar. Berhenti lebih cepat jika mereka menolak atau meminta Anda berhenti.' },
+        { q: 'Apakah boleh follow up di WA setelah lewat 24 jam?', a: 'Di WhatsApp Business Platform boleh, tetapi hanya dengan template pesan yang sudah disetujui, kepada pelanggan yang sudah opt-in.' },
+        { q: 'Bagaimana jika chat sudah dibaca tetapi tidak dibalas?', a: 'Beri jeda sebelum menulis lagi, lalu kirim sesuatu yang baru dan berguna. Jangan menanyakan mengapa mereka belum menjawab.' },
+      ],
+    },
+    {
       key: 'privacy',
       slug: 'privasi',
       kind: 'legal',
