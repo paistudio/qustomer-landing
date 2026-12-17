@@ -231,6 +231,7 @@ export const id: Copy = {
           { label: 'Klinik kecantikan dan wellness', href: '/id/industri/kecantikan-wellness' },
           { label: 'Pendidikan dan kursus', href: '/id/industri/pendidikan' },
           { label: 'Panduan kecepatan respons leads', href: '/id/panduan/kecepatan-respons-leads' },
+          { label: 'Panduan follow up lewat WA', href: '/id/panduan/cara-follow-up-customer-lewat-wa' },
         ],
       },
       {

@@ -1,7 +1,7 @@
 // English copy for the inner SEO / legal pages. Indonesian lives in pages-id.ts (same keys, own slugs).
 export type PageKey =
   | 'leadManagement' | 'followUp' | 'booking' | 'whatsappApi'
-  | 'beauty' | 'education' | 'responseGuide' | 'privacy' | 'terms';
+  | 'beauty' | 'education' | 'responseGuide' | 'followUpGuide' | 'privacy' | 'terms';
 
 export interface Section { h2: string; paras?: string[]; items?: { t: string; d: string }[] }
 export interface PageCopy {
@@ -286,6 +286,87 @@ export const pagesEn: PagesBundle = {
           h2: 'Where we come in',
           paras: ['If the self-check showed gaps, that is the work we do: we set up the replies, bookings and follow-ups around your process and run them with you.'],
         },
+      ],
+    },
+    {
+      key: 'followUpGuide',
+      slug: 'guides/follow-up-customers-on-whatsapp',
+      kind: 'guide',
+      metaTitle: 'How to Follow Up Customers on WhatsApp | Qustomer',
+      description: 'How to follow up customers on WhatsApp: when to send, what to say, message examples you can adapt, and the 24-hour template rule.',
+      label: 'WhatsApp follow-up guide',
+      eyebrow: 'Guide',
+      h1: 'How to follow up customers on WhatsApp',
+      lead: 'A good follow-up is short, refers to what the customer actually asked and makes the next step easy. Here is when to send it and what to say.',
+      sections: [
+        {
+          h2: 'Before you send anything',
+          items: [
+            { t: 'Read the last chat', d: 'Know what they asked, what you answered and what is still open.' },
+            { t: 'Have one reason to write', d: 'An open question, a free slot or the information you promised. “Just checking in” gives them nothing to answer.' },
+            { t: 'Ask one thing', d: 'A question that can be answered in a few words gets a reply more easily than a long message.' },
+            { t: 'Check you may message them', d: 'Follow up people who contacted you or agreed to hear from you, and stop when they ask.' },
+          ],
+        },
+        {
+          h2: 'When to follow up',
+          paras: [
+            'There is no timing that suits every business. The schedule below is a starting point: adjust it to how long your customers usually take to decide.',
+          ],
+        },
+        {
+          h2: 'A simple schedule to start with',
+          items: [
+            { t: 'Same day', d: 'Send what you promised, such as a price list, location or available times.' },
+            { t: 'The next day', d: 'If there is no reply, ask one easy question. Staying close to their last message also keeps you within the 24-hour window described below.' },
+            { t: 'Three to four days later', d: 'Add something useful: an answer to a common worry, or a new slot.' },
+            { t: 'About a week later', d: 'Close politely and leave the door open. After that, wait for them or for a real reason to write.' },
+          ],
+        },
+        {
+          h2: 'WhatsApp follow-up message examples',
+          paras: [
+            'Replace the words in square brackets and keep your own tone.',
+          ],
+        },
+        {
+          h2: 'Six messages you can adapt',
+          items: [
+            { t: 'After a price question', d: '“Hi [name], this is [your name] from [business]. Yesterday you asked about [service]. Would you like me to explain which option fits your needs?”' },
+            { t: 'No reply after details', d: '“Hi [name], did the information about [service] come through? If anything is unclear, just send your question here.”' },
+            { t: 'Offering a time', d: '“Hi [name], we have openings on [day] at [time] and [day] at [time]. Which one suits you?”' },
+            { t: 'After a visit or consultation', d: '“Hi [name], thank you for coming in today. Do you have any questions about what we discussed?”' },
+            { t: 'Missed appointment', d: '“Hi [name], we missed you today. No problem. Would you like to pick another time?”' },
+            { t: 'Closing the loop', d: '“Hi [name], I will leave it here for now so I do not crowd your chat. Message us any time you want to continue.”' },
+          ],
+        },
+        {
+          h2: 'The 24-hour rule on the WhatsApp Business Platform',
+          paras: [
+            'If you use the WhatsApp Business Platform (the API), you can reply with free-form messages for 24 hours after the customer’s last message. Each new message from the customer restarts that window.',
+            'Once it closes, you can only start the conversation again with a message template that WhatsApp has approved. The customer also needs to have opted in. Prepare templates for your usual follow-ups before you need them.',
+          ],
+        },
+        {
+          h2: 'Habits to avoid',
+          items: [
+            { t: 'Sending the same text to everyone', d: 'It reads like a broadcast and may lead people to block or report your number.' },
+            { t: 'Messaging again and again', d: 'Several messages in a row add pressure without adding information.' },
+            { t: 'Writing late at night', d: 'Send during hours when you would be comfortable calling.' },
+            { t: 'Keeping it in your head', d: 'Note the next follow-up date for every open chat, and who sends it.' },
+          ],
+        },
+        {
+          h2: 'Where we come in',
+          paras: [
+            'Doing this for a few chats is easy. Doing it for every lead, every week, is the hard part. That is the work we do: we set up the replies, reminders and follow-ups around your process and run them with you.',
+          ],
+        },
+      ],
+      faq: [
+        { q: 'How many times should I follow up a customer?', a: 'Two or three follow-ups after your first answer is a reasonable starting point. Stop sooner if they say no or ask you to stop.' },
+        { q: 'Can I follow up after 24 hours on WhatsApp?', a: 'On the WhatsApp Business Platform, yes, but only with an approved message template sent to a customer who has opted in.' },
+        { q: 'What if the customer has read the message but not replied?', a: 'Wait before writing again, then send something new and useful. Do not ask why they have not answered.' },
       ],
     },
     {
