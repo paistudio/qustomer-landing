@@ -385,7 +385,7 @@ export const pagesEn: PagesBundle = {
         {
           h2: '1. Who we are',
           paras: [
-            'Qustomer provides a service that sets up and runs customer conversations for businesses. It is operated by PT Pilar Antar Informasi, Jaya Harmoni JH4-3, Sidoarjo, Indonesia. For privacy questions, contact Akbar Putra, Founder at team@qustomer.id.',
+            'Qustomer provides a service that sets up and runs customer conversations for businesses and, for clients who ask for it, publishes and schedules social media content, including TikTok videos, on the client’s own accounts. It is operated by PT Pilar Antar Informasi, Jaya Harmoni JH4-3, Sidoarjo, Indonesia. For privacy questions, contact Akbar Putra, Founder at team@qustomer.id.',
           ],
         },
         {
@@ -434,9 +434,9 @@ export const pagesEn: PagesBundle = {
         {
           h2: '9. TikTok and other connected accounts',
           paras: [
-            'A business client can connect its TikTok account to the Qustomer app (app.qustomer.id). We receive only the data the account holder authorises on TikTok’s permission screen, such as basic profile information and, only where that permission is granted, content, comments or messages.',
-            'We use TikTok data only to provide the features the client asked for: showing the connected account, and publishing the videos the user uploads to that account at the time the user schedules, with the caption, privacy and interaction settings the user chooses. We do not sell it, use it for advertising or share it with others, apart from the service providers that host and run the service.',
-            'You can disconnect at any time in the Qustomer app or by removing Qustomer’s access in your TikTok settings. To have TikTok data deleted, email team@qustomer.id. We delete it unless the law requires us to keep it.',
+            'A business client can connect its TikTok account to our content publishing tool (content.qustomer.id) through TikTok Login Kit. We receive only the data the account holder authorises on TikTok’s permission screen: basic profile information and statistics (user.info.basic, user.info.profile, user.info.stats), the list of the account’s videos and their public performance numbers (video.list), and permission to upload and publish videos on the account’s behalf (video.upload, video.publish).',
+            'We use TikTok data only to provide the features the client asked for: showing the connected account and its analytics, and publishing the videos the user uploads to that account through the TikTok Content Posting API, at the time the user schedules, with the caption, privacy and interaction settings the user chooses. We never post anything the user has not chosen and approved. We do not sell it, use it for advertising or share it with others, apart from the service providers that host and run the service.',
+            'You can disconnect at any time in the content tool or by removing Qustomer’s access in your TikTok settings. To have TikTok data deleted, email team@qustomer.id. We delete it unless the law requires us to keep it.',
           ],
         },
         {
@@ -499,7 +499,7 @@ export const pagesEn: PagesBundle = {
         {
           h2: '3. Our service',
           paras: [
-            'Qustomer sets up and runs customer conversations for businesses. We do not guarantee specific results, such as a number of leads, bookings or sales.',
+            'Qustomer sets up and runs customer conversations for businesses. For clients who ask for it, we also schedule and publish social media content, including TikTok videos, to the client’s own accounts through content.qustomer.id, only with the client’s authorisation and only content the client has approved. We do not guarantee specific results, such as a number of leads, bookings or sales.',
           ],
         },
         {
@@ -517,7 +517,7 @@ export const pagesEn: PagesBundle = {
         {
           h2: '6. Connected accounts, including TikTok',
           paras: [
-            'These terms also apply to the Qustomer app at app.qustomer.id. If you connect a TikTok account or another third-party account, you confirm you are allowed to do so and you authorise us to access it within the permissions you grant, only to provide the service.',
+            'These terms also apply to the Qustomer app at app.qustomer.id and to our content publishing tool at content.qustomer.id. If you connect a TikTok account or another third-party account, you confirm you are allowed to do so and you authorise us to access it within the permissions you grant, only to provide the service.',
             'Your use of TikTok remains subject to TikTok’s own terms and policies. You can disconnect at any time. Qustomer is not affiliated with or endorsed by TikTok.',
           ],
         },

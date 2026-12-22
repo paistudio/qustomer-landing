@@ -359,7 +359,7 @@ export const pagesId: PagesBundle = {
         {
           h2: '1. Siapa kami',
           paras: [
-            'Qustomer menyediakan layanan yang menyiapkan dan menjalankan percakapan pelanggan untuk bisnis. Layanan ini dioperasikan oleh PT Pilar Antar Informasi, Jaya Harmoni JH4-3, Sidoarjo, Indonesia. Untuk pertanyaan privasi, hubungi Akbar Putra, Founder di team@qustomer.id.',
+            'Qustomer menyediakan layanan yang menyiapkan dan menjalankan percakapan pelanggan untuk bisnis dan, bagi klien yang memintanya, menjadwalkan serta menerbitkan konten media sosial, termasuk video TikTok, di akun milik klien sendiri. Layanan ini dioperasikan oleh PT Pilar Antar Informasi, Jaya Harmoni JH4-3, Sidoarjo, Indonesia. Untuk pertanyaan privasi, hubungi Akbar Putra, Founder di team@qustomer.id.',
           ],
         },
         {
@@ -408,9 +408,9 @@ export const pagesId: PagesBundle = {
         {
           h2: '9. TikTok dan akun terhubung lainnya',
           paras: [
-            'Klien bisnis dapat menghubungkan akun TikTok miliknya ke aplikasi Qustomer (app.qustomer.id). Kami hanya menerima data yang diizinkan pemilik akun pada layar izin TikTok, seperti informasi profil dasar dan, hanya jika izin tersebut diberikan, konten, komentar, atau pesan.',
-            'Data TikTok kami gunakan hanya untuk menjalankan fitur yang diminta klien: menampilkan akun yang terhubung, serta menerbitkan video yang diunggah pengguna ke akun tersebut pada waktu yang dijadwalkan pengguna, dengan caption, privasi, dan pengaturan interaksi yang dipilih pengguna. Kami tidak menjualnya, tidak memakainya untuk iklan, dan tidak membagikannya, kecuali kepada penyedia layanan yang menghosting dan menjalankan layanan ini.',
-            'Anda dapat memutuskan hubungan kapan saja di aplikasi Qustomer atau dengan mencabut akses Qustomer di pengaturan TikTok. Untuk meminta penghapusan data TikTok, kirim email ke team@qustomer.id. Kami menghapusnya kecuali hukum mewajibkan kami menyimpannya.',
+            'Klien bisnis dapat menghubungkan akun TikTok miliknya ke alat publikasi konten kami (content.qustomer.id) melalui TikTok Login Kit. Kami hanya menerima data yang diizinkan pemilik akun pada layar izin TikTok: informasi profil dasar dan statistik (user.info.basic, user.info.profile, user.info.stats), daftar video akun beserta angka performa publiknya (video.list), serta izin untuk mengunggah dan menerbitkan video atas nama akun (video.upload, video.publish).',
+            'Data TikTok kami gunakan hanya untuk menjalankan fitur yang diminta klien: menampilkan akun yang terhubung beserta analitiknya, serta menerbitkan video yang diunggah pengguna ke akun tersebut melalui TikTok Content Posting API pada waktu yang dijadwalkan pengguna, dengan caption, privasi, dan pengaturan interaksi yang dipilih pengguna. Kami tidak pernah memposting apa pun yang tidak dipilih dan disetujui pengguna. Kami tidak menjualnya, tidak memakainya untuk iklan, dan tidak membagikannya, kecuali kepada penyedia layanan yang menghosting dan menjalankan layanan ini.',
+            'Anda dapat memutuskan hubungan kapan saja di alat konten kami atau dengan mencabut akses Qustomer di pengaturan TikTok. Untuk meminta penghapusan data TikTok, kirim email ke team@qustomer.id. Kami menghapusnya kecuali hukum mewajibkan kami menyimpannya.',
           ],
         },
         {
@@ -473,7 +473,7 @@ export const pagesId: PagesBundle = {
         {
           h2: '3. Layanan kami',
           paras: [
-            'Qustomer menyiapkan dan menjalankan percakapan pelanggan untuk bisnis. Kami tidak menjamin hasil tertentu, seperti jumlah leads, booking, atau penjualan.',
+            'Qustomer menyiapkan dan menjalankan percakapan pelanggan untuk bisnis. Bagi klien yang memintanya, kami juga menjadwalkan dan menerbitkan konten media sosial, termasuk video TikTok, ke akun milik klien sendiri melalui content.qustomer.id, hanya dengan otorisasi klien dan hanya konten yang telah disetujui klien. Kami tidak menjamin hasil tertentu, seperti jumlah leads, booking, atau penjualan.',
           ],
         },
         {
@@ -491,7 +491,7 @@ export const pagesId: PagesBundle = {
         {
           h2: '6. Akun terhubung, termasuk TikTok',
           paras: [
-            'Syarat ini juga berlaku untuk aplikasi Qustomer di app.qustomer.id. Jika Anda menghubungkan akun TikTok atau akun pihak ketiga lainnya, Anda menyatakan berhak melakukannya dan mengizinkan kami mengaksesnya sebatas izin yang Anda berikan, hanya untuk menjalankan layanan.',
+            'Syarat ini juga berlaku untuk aplikasi Qustomer di app.qustomer.id dan alat publikasi konten kami di content.qustomer.id. Jika Anda menghubungkan akun TikTok atau akun pihak ketiga lainnya, Anda menyatakan berhak melakukannya dan mengizinkan kami mengaksesnya sebatas izin yang Anda berikan, hanya untuk menjalankan layanan.',
             'Penggunaan TikTok tetap tunduk pada syarat dan kebijakan TikTok. Anda dapat memutuskan hubungan kapan saja. Qustomer tidak berafiliasi dengan dan tidak didukung oleh TikTok.',
           ],
         },
